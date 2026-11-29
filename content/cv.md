@@ -1,8 +1,20 @@
-## Academic background
+## Education
 
-- **PhD candidate**, Australian National University, 2023–present.
-- **MPhil**, Climate Economics and Sustainable Development, Beijing Institute of Technology, 2019–2021.
-- **BSc**, Energy Economics, China University of Petroleum (Beijing), 2015–2019.
+**2023.11 – Present · Australian National University**  
+*PhD, Fenner School of Environment & Society*  
+Canberra, Australia  
+Research: City Linkages and Supply System Resilience Under Climate Disasters  
+Supervisors: Prof. Xuemei Bai, A/Prof. Steven Lade, and Dr. Tim Baynes
+
+**2019.09 – 2021.07 · Beijing Institute of Technology**  
+*MPhil, Climate Economics and Sustainable Development*  
+Beijing, China  
+Research: Micro-level Mechanisms and Protective Effects of Individual Defensive Behaviours in Response to Environmental Pollution
+
+**2015.09 – 2019.06 · China University of Petroleum (Beijing)**  
+*BSc, Energy Economics*  
+Beijing, China  
+Research: The Energy Rebound Effect of New Energy Vehicles: Evidence from Beijing Residents
 
 ## Working Experience
 

@@ -33,6 +33,12 @@ jobs:
       - name: Build site
         run: npm run build
 
+      - name: Verify exported pages
+        run: |
+          for page in index.html research/index.html publications/index.html cv/index.html teaching/index.html ideas/index.html; do
+            test -s "out/$page" || { echo "Missing page: $page"; exit 1; }
+          done
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

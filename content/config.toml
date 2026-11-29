@@ -54,37 +54,32 @@ target = "about"
 href = "/"
 
 [[navigation]]
-title = "Education"
-type = "page"
-target = "education"
-href = "/education"
-
-[[navigation]]
 title = "Research"
 type = "page"
 target = "research"
-href = "/research"
+href = "/research/"
 
 [[navigation]]
-title = "Publications"
+title = "Publication"
 type = "page"
 target = "publications"
-href = "/publications"
+href = "/publications/"
 
 [[navigation]]
 title = "CV"
 type = "page"
 target = "cv"
-href = "/cv"
+href = "/cv/"
+
 [[navigation]]
 title = "Teaching"
 type = "page"
 target = "teaching"
-href = "/teaching"
+href = "/teaching/"
 
 [[navigation]]
 title = "Sharing Ideas"
 type = "page"
 target = "ideas"
-href = "/ideas"
+href = "/ideas/"
 

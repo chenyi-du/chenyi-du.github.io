@@ -141,32 +141,6 @@ content:
             label: URL
             type: string
 
-  - name: education
-    label: Education
-    type: file
-    path: content/data/education.json
-    format: json
-    list: true
-    fields:
-      - name: period
-        label: Dates
-        type: string
-      - name: institution
-        label: University
-        type: string
-      - name: location
-        label: Location
-        type: string
-      - name: degree
-        label: Degree
-        type: string
-      - name: project
-        label: Research project
-        type: text
-      - name: supervisors
-        label: Supervisors
-        type: string
-
   - name: teaching
     label: Teaching
     type: file
