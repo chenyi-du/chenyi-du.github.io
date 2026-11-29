@@ -108,12 +108,12 @@ export default function Profile({ author, social, features, researchInterests }:
             className="lg:sticky lg:top-24"
         >
             {/* Profile Image */}
-            <div className="w-36 h-36 sm:w-40 sm:h-40 mx-auto mb-5 rounded-xl overflow-hidden shadow-sm">
+            <div className="w-44 h-44 sm:w-48 sm:h-48 mx-auto mb-5 rounded-xl overflow-hidden shadow-sm">
                 <Image
                     src={author.avatar}
                     alt={author.name}
-                    width={160}
-                    height={160}
+                    width={192}
+                    height={192}
                     className="w-full h-full object-cover object-center"
                     priority
                 />
