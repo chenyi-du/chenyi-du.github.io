@@ -28,7 +28,7 @@ export default function Skills({ title = 'Skills' }: SkillsProps) {
                 <li key={skill.name} className="flex min-w-0 flex-col items-center gap-1.5">
                   <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" role="img" aria-label={skill.name + ': ' + level + '%'}>
                     <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" className="stroke-neutral-200 dark:stroke-neutral-800" />
-                    <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" pathLength="100" strokeDasharray={level + ' ' + (100 - level)} transform="rotate(-90 32 32)" className="stroke-accent" />
+                    <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" pathLength="100" strokeDasharray={level + ' ' + (100 - level)} transform="rotate(-90 32 32)" stroke="#D4AF37" />
                   </svg>
                   <span className="text-xs sm:text-sm font-medium text-primary">{skill.name}</span>
                 </li>
