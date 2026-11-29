@@ -30,28 +30,12 @@
     }
   ],
   "methods": [
-    {
-      "title": "Econometrics & causal inference",
-      "items": [
-        "Regression and panel data analysis",
-        "Causal inference"
-      ]
-    },
-    {
-      "title": "Systems modelling & simulation",
-      "items": [
-        "Agent-based modelling (ABM)",
-        "Input–output analysis",
-        "Network analysis"
-      ]
-    },
-    {
-      "title": "AI & data science",
-      "items": [
-        "Machine learning",
-        "Large language models (LLMs) and NLP",
-        "GIS and remote sensing"
-      ]
-    }
-  ]
+    "Econometrics",
+    "Machine learning",
+    "Causal inference",
+    "Agent-based models (ABM)",
+    "Network analysis",
+    "Large language models (LLMs) and NLP"
+  ],
+  "currentMethod": "Currently working with an input–output model."
 }

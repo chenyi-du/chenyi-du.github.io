@@ -71,7 +71,7 @@ content:
     format: json
     fields:
       - name: programming
-        label: Programming & software
+        label: Programming
         type: object
         list: true
         fields:
@@ -88,18 +88,12 @@ content:
                 - Advanced
                 - Intermediate
       - name: methods
-        label: Modelling & research methods
-        type: object
+        label: Modeling and Methods
+        type: string
         list: true
-        fields:
-          - name: title
-            label: Method category
-            type: string
-            required: true
-          - name: items
-            label: Methods
-            type: string
-            list: true
+      - name: currentMethod
+        label: Current modeling work
+        type: string
 
   - name: research
     label: Research Projects
