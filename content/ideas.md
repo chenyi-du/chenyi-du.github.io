@@ -8,4 +8,4 @@ A place to share my thoughts, questions, and interesting ideas I come across, bo
 
 ## Just for Fun
 
-Little projects and random things I make in my spare time, just out of curiosity or for fun.
+Little projects and random things I make in my spare time, just for fun.
