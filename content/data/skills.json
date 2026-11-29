@@ -30,12 +30,12 @@
     }
   ],
   "methods": [
-    "Statistical modeling / econometrics",
-    "Machine learning",
-    "Causal inference",
-    "Agent-based modeling (ABM)",
-    "Social network analysis",
-    "LLMs & NLP",
-    "Questionnaire design & survey research"
+    "Statistical Modeling / Econometrics",
+    "Machine Learning",
+    "Causal Inference",
+    "Agent-Based Modeling (ABM)",
+    "Network Analysis",
+    "Large Language Models (LLMs) & Natural Language Processing (NLP)",
+    "Questionnaire Design & Survey Research"
   ]
 }

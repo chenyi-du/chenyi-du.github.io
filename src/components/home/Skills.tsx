@@ -21,11 +21,11 @@ export default function Skills({ title = 'Skills' }: SkillsProps) {
       <div className="space-y-5">
         <div>
           <h3 className="text-base font-semibold text-primary mb-3">Programming</h3>
-          <ul className="grid grid-cols-4 sm:grid-cols-7 gap-x-2 gap-y-4">
+          <ul className="flex flex-wrap items-start gap-x-2 gap-y-3">
             {skills.programming.map((skill) => {
               const level = Math.max(0, Math.min(100, skill.level));
               return (
-                <li key={skill.name} className="flex min-w-0 flex-col items-center gap-1.5">
+                <li key={skill.name} className="flex w-16 shrink-0 flex-col items-center gap-1.5">
                   <svg viewBox="0 0 64 64" className="w-8 h-8 sm:w-9 sm:h-9" role="img" aria-label={skill.name + ': ' + level + '%'}>
                     <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" className="stroke-neutral-200 dark:stroke-neutral-800" />
                     <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" pathLength="100" strokeDasharray={level + ' ' + (100 - level)} transform="rotate(-90 32 32)" stroke="#D4AF37" />
