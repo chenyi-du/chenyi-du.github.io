@@ -64,6 +64,43 @@ content:
     type: file
     path: content/bio.md
 
+  - name: skills
+    label: Home - Skills
+    type: file
+    path: content/data/skills.json
+    format: json
+    fields:
+      - name: programming
+        label: Programming & software
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Language or software
+            type: string
+            required: true
+          - name: level
+            label: Proficiency
+            type: select
+            required: true
+            options:
+              values:
+                - Advanced
+                - Intermediate
+      - name: methods
+        label: Modelling & research methods
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Method category
+            type: string
+            required: true
+          - name: items
+            label: Methods
+            type: string
+            list: true
+
   - name: research
     label: Research Projects
     type: file

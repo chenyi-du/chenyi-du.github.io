@@ -1,0 +1,57 @@
+{
+  "programming": [
+    {
+      "name": "Python",
+      "level": "Advanced"
+    },
+    {
+      "name": "R",
+      "level": "Advanced"
+    },
+    {
+      "name": "Stata",
+      "level": "Advanced"
+    },
+    {
+      "name": "C",
+      "level": "Advanced"
+    },
+    {
+      "name": "MATLAB",
+      "level": "Advanced"
+    },
+    {
+      "name": "SQL",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Java",
+      "level": "Intermediate"
+    }
+  ],
+  "methods": [
+    {
+      "title": "Econometrics & causal inference",
+      "items": [
+        "Regression and panel data analysis",
+        "Causal inference"
+      ]
+    },
+    {
+      "title": "Systems modelling & simulation",
+      "items": [
+        "Agent-based modelling (ABM)",
+        "Input–output analysis",
+        "Network analysis"
+      ]
+    },
+    {
+      "title": "AI & data science",
+      "items": [
+        "Machine learning",
+        "Large language models (LLMs) and NLP",
+        "GIS and remote sensing"
+      ]
+    }
+  ]
+}

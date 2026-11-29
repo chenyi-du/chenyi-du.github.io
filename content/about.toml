@@ -11,6 +11,11 @@ source = "bio.md"
 title = "About Me"
 
 [[sections]]
+id = "skills"
+type = "skills"
+title = "Skills"
+
+[[sections]]
 id = "featured_publications"
 type = "markdown"
 source = "coming-soon.md"
