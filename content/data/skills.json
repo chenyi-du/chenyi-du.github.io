@@ -13,11 +13,11 @@
       "level": 100
     },
     {
-      "name": "MATLAB",
+      "name": "MATLab",
       "level": 100
     },
     {
-      "name": "C",
+      "name": "C+",
       "level": 75
     },
     {
@@ -34,7 +34,7 @@
     "Machine Learning",
     "Causal Inference",
     "Agent-Based Modeling (ABM)",
-    "Network Analysis",
+    "Social Network Analysis",
     "Large Language Models (LLMs) & Natural Language Processing (NLP)",
     "Questionnaire Design & Survey Research"
   ]
