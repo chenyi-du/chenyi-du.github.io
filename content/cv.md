@@ -1,6 +1,6 @@
 ## Academic background
 
-- **PhD researcher**, Australian National University, 2023–present.
+- **PhD candidate**, Australian National University, 2023–present.
 - **MPhil**, Climate Economics and Sustainable Development, Beijing Institute of Technology, 2019–2021.
 - **BSc**, Energy Economics, China University of Petroleum (Beijing), 2015–2019.
 
@@ -9,10 +9,6 @@
 **2021.07 – 2023.09 · The Chinese University of Hong Kong, Shenzhen and Hong Kong**  
 *Full-time Research Associate*  
 Supported empirical research in economics and policy analysis, and assisted with tutorials and teaching in economics courses.
-
-**2018.10 – 2019.02 · Sinopec (China Petrochemical Corporation), Beijing**  
-*Project Management Intern*  
-Supported a Brazil–Norway–China cooperation project through quantitative analysis, progress evaluation and international project coordination.
 
 **2018.06 – 2018.09 · Ernst & Young (EY), Beijing**  
 *Energy and Digital Transformation Consulting Intern*  
