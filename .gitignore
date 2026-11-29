@@ -42,3 +42,6 @@ next-env.d.ts
 
 # wrangler
 .wrangler
+
+# Generated high-DPI portraits
+/public/media/generated-portrait-*.jpg

@@ -109,14 +109,19 @@ export default function Profile({ author, social, features, researchInterests }:
         >
             {/* Profile Image */}
             <div className="w-44 h-44 sm:w-48 sm:h-48 mx-auto mb-5 rounded-xl overflow-hidden shadow-sm">
-                <Image
-                    src={author.avatar}
-                    alt={author.name}
-                    width={192}
-                    height={192}
-                    className="w-full h-full object-cover object-center"
-                    priority
-                />
+                <picture className="block w-full h-full">
+                    {author.avatar.startsWith('/') && !author.avatar.startsWith('//') && (
+                        <source srcSet="/media/generated-portrait-192.jpg 1x, /media/generated-portrait-384.jpg 2x, /media/generated-portrait-576.jpg 3x" type="image/jpeg" />
+                    )}
+                    <Image
+                        src={author.avatar}
+                        alt={author.name}
+                        width={192}
+                        height={192}
+                        className="w-full h-full object-cover object-center"
+                        priority
+                    />
+                </picture>
             </div>
 
             {/* Name and Title */}
