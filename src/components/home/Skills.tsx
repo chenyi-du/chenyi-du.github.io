@@ -8,8 +8,6 @@ interface SkillsProps {
 }
 
 export default function Skills({ title = 'Skills' }: SkillsProps) {
-  const proficiencyLevels = Array.from(new Set(skills.programming.map((skill) => skill.level)));
-
   return (
     <motion.section
       id="skills"
@@ -20,24 +18,27 @@ export default function Skills({ title = 'Skills' }: SkillsProps) {
       className="scroll-mt-24"
     >
       <h2 id="skills-heading" className="text-2xl font-serif font-bold text-primary mb-5">{title}</h2>
-      <div className="grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-6">
-        <div className="min-w-0">
+      <div className="space-y-5">
+        <div>
           <h3 className="text-base font-semibold text-primary mb-3">Programming</h3>
-          <dl className="space-y-2 text-sm leading-relaxed text-neutral-700 dark:text-neutral-600">
-            {proficiencyLevels.map((level) => (
-              <div key={level}>
-                <dt className="inline font-medium text-primary">{level}: </dt>
-                <dd className="inline">{skills.programming.filter((skill) => skill.level === level).map((skill) => skill.name).join(', ')}</dd>
-              </div>
-            ))}
-          </dl>
+          <ul className="grid grid-cols-4 sm:grid-cols-7 gap-x-2 gap-y-4">
+            {skills.programming.map((skill) => {
+              const level = Math.max(0, Math.min(100, skill.level));
+              return (
+                <li key={skill.name} className="flex min-w-0 flex-col items-center gap-1.5">
+                  <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" role="img" aria-label={skill.name + ': ' + level + '%'}>
+                    <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" className="stroke-neutral-200 dark:stroke-neutral-800" />
+                    <circle cx="32" cy="32" r="26" fill="none" strokeWidth="5" pathLength="100" strokeDasharray={level + ' ' + (100 - level)} transform="rotate(-90 32 32)" className="stroke-accent" />
+                  </svg>
+                  <span className="text-xs sm:text-sm font-medium text-primary">{skill.name}</span>
+                </li>
+              );
+            })}
+          </ul>
         </div>
-        <div className="min-w-0 border-t md:border-t-0 md:border-l border-neutral-200 dark:border-neutral-800 pt-5 md:pt-0 md:pl-6">
-          <h3 className="text-base font-semibold text-primary mb-3">Modeling and Methods</h3>
-          <div className="space-y-2 text-sm leading-relaxed text-neutral-700 dark:text-neutral-600">
-            <p>{skills.methods.join(' · ')}</p>
-            {skills.currentMethod && <p>{skills.currentMethod}</p>}
-          </div>
+        <div className="border-t border-neutral-200 dark:border-neutral-800 pt-4">
+          <h3 className="text-base font-semibold text-primary mb-2">Modeling Methods</h3>
+          <p className="text-sm leading-relaxed text-neutral-700 dark:text-neutral-600">{skills.methods.join(' · ')}</p>
         </div>
       </div>
     </motion.section>

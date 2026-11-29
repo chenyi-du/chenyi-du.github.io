@@ -80,20 +80,13 @@ content:
             type: string
             required: true
           - name: level
-            label: Proficiency
-            type: select
+            label: Proficiency (0–100)
+            type: number
             required: true
-            options:
-              values:
-                - Advanced
-                - Intermediate
       - name: methods
-        label: Modeling and Methods
+        label: Modeling Methods
         type: string
         list: true
-      - name: currentMethod
-        label: Current modeling work
-        type: string
 
   - name: research
     label: Research Projects

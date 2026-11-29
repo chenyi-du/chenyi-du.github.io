@@ -2,40 +2,40 @@
   "programming": [
     {
       "name": "Python",
-      "level": "Advanced"
+      "level": 100
     },
     {
       "name": "R",
-      "level": "Advanced"
-    },
-    {
-      "name": "Stata",
-      "level": "Advanced"
-    },
-    {
-      "name": "C",
-      "level": "Advanced"
+      "level": 100
     },
     {
       "name": "MATLAB",
-      "level": "Advanced"
+      "level": 100
+    },
+    {
+      "name": "Stata",
+      "level": 100
+    },
+    {
+      "name": "C",
+      "level": 75
     },
     {
       "name": "SQL",
-      "level": "Intermediate"
+      "level": 50
     },
     {
       "name": "Java",
-      "level": "Intermediate"
+      "level": 25
     }
   ],
   "methods": [
-    "Econometrics",
+    "Statistical modeling / econometrics",
     "Machine learning",
     "Causal inference",
-    "Agent-based models (ABM)",
-    "Network analysis",
-    "Large language models (LLMs) and NLP"
-  ],
-  "currentMethod": "Currently working with an input–output model."
+    "Agent-based modeling (ABM)",
+    "Social network analysis",
+    "LLMs & NLP",
+    "Questionnaire design & survey research"
+  ]
 }
